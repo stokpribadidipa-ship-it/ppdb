@@ -53,6 +53,9 @@ ppdb/
 
 ---
 
+login 
+admin : admin123
+
 ## Fitur Utama
 - **Landing Page:** Informasi PPDB, profil jurusan **RPL** & **TKJ**, alur pendaftaran 4 langkah, FAQ, dan fitur **Cek Status Pendaftaran** berdasarkan 10 digit NISN.
 - **Formulir Pendaftaran Interaktif:** Progress bar kelengkapan form, validasi real-time dengan 5 event JavaScript (`oninput`, `onkeyup`, `onchange`, `onclick`, `onsubmit`), dan modal pratinjau data anti-XSS.
